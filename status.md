@@ -1,21 +1,21 @@
 # keiba system status
 
-generated_at: 2026-11-29T21:30:05 (JST)
+generated_at: 2026-11-30T21:30:08 (JST)
 STATUS: OK
 
 ## collection
-latest_snapshot_date: 20261130
+latest_snapshot_date: 20261201
 latest_snapshot_count: 14
-latest_snapshot_mtime: 2026-11-29T21:06:11
+latest_snapshot_mtime: 2026-11-30T21:01:07
 days_since_latest: 0.02
 max_gap_minutes: 65
-nonempty_files: 14
-latest_racecard_date: 20261130
+nonempty_files: 13
+latest_racecard_date: 20261201
 
 ## push
-autopush_log_mtime: 2026-11-29T21:30:05
+autopush_log_mtime: 2026-11-30T21:30:07
 hours_since_push_log: 0.0
-autopush_last_result: [2026-11-29 21:30:05] push OK
+autopush_last_result: [2026-11-30 21:30:07] push OK
 
 ## evaluation
 pipeline_result_mtime: 2026-11-11T21:34:06
